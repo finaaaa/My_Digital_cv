@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shella_Alfina | My Digital CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<div id="glow"></div>
+
+<header class="nav">
+  <a href="#home" class="logo">Shella_Alfina</a>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+    <a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="toggle" aria-label="Ganti tema"><span class="knob"></span></button>
+  <button id="burger" aria-label="Menu">☰</button>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="hello">Halo, shella........</p>
+    <h1>Shella</h1>
+    <p class="role">Mahasiswa <span id="typing"></span><i class="caret"></i></p>
+    <p class="lead">Mahasiswa Teknologi Informasi Universitas Teuku Umar yang suka mengubah ide menjadi tampilan web yang rapi, hangat, dan mudah dipakai.</p>
+    <div class="btns">
+      <a href="#portfolio" class="btn-wave">Lihat karya saya</a>
+      <a href="#contact" class="btn-sun"><span class="orb"></span>Ajak ngobrol</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="arch"><img src="foto.jpg" alt="Foto Shella di pantai saat senja"></div>
+    <span class="sticker">Aceh Barat<br>golden hour</span>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <h2>About</h2>
+  <div class="about-grid">
+    <p>Halo teman......Saya Shella, mahasiswa Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Teuku Umar, Meulaboh. Saya menyukai desain antarmuka yang tenang dan estetik, serta senang belajar HTML, CSS, dan JavaScript. Bagi saya, website yang baik itu indah dilihat sekaligus mudah digunakan.</p>
+    <div class="counters">
+      <div><b data-to="3">0</b><span>Tahun kuliah</span></div>
+      <div><b data-to="4">0</b><span>Proyek belajar</span></div>
+      <div><b data-to="2">0</b><span>Sertifikat</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="sec">
+  <h2>Education</h2>
+  <ol class="timeline">
+    <li><time>2023 – sekarang</time><h3>S1 Teknologi Informasi</h3><p>Universitas Teuku Umar, Meulaboh, Aceh Barat.</p></li>
+    <li><time>2020 – 2023</time><h3>SMA / SMK</h3><p>MAN 1 Aceh Barat.</p></li>
+    <li><time>2017 – 2020</time><h3>SMP</h3><p>MTSN 3 Aceh Barat.</p></li>
+  </ol>
+</section>
+
+<section id="skills" class="sec">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill" data-v="90"><label>HTML</label><div class="bar"><i></i></div><em>90%</em></div>
+    <div class="skill" data-v="80"><label>CSS</label><div class="bar"><i></i></div><em>80%</em></div>
+    <div class="skill" data-v="65"><label>JavaScript</label><div class="bar"><i></i></div><em>65%</em></div>
+    <div class="skill" data-v="75"><label>Desain UI FIGMA</label><div class="bar"><i></i></div><em>75%</em></div>
+    <div class="skill" data-v="85"><label>CANVA</label><div class="bar"><i></i></div><em>85%</em></div>
+  </div>
+</section>
+
+<section id="experience" class="sec">
+  <h2>Experience &amp; Achievements</h2>
+  <div class="tabs">
+    <button class="tab on" data-t="exp">Pengalaman</button>
+    <button class="tab" data-t="ach">Prestasi</button>
+  </div>
+  <div class="panel on" id="exp">
+    <article><h3>Anggota Kepanitiaan Acara Kampus</h3><p>Membantu dalam dokumentasi kegiatan kampus.</p></article>
+    <article><h3>Kerja Praktik di DISKOMINSA Aceh Barat</h3><p>Membantu dinas dalam mengelola data masyarakat.</p></article>
+  </div>
+  <div class="panel" id="ach">
+    <article><h3>Pernah Menjuarai Lomba Tahfidz Qur'an</h3><p>Tahun 2018.</p></article>
+    <article><h3>Pernah Menjuarai Lomba Tartil Qur'an</h3><p>Tahun 2019.</p></article>
+  </div>
+</section>
+
+<section id="portfolio" class="sec">
+  <h2>Portfolio</h2>
+  <div class="filters">
+    <button class="chip on" data-f="all">Semua</button>
+    <button class="chip" data-f="web">Web</button>
+    <button class="chip" data-f="desain">Desain</button>
+  </div>
+  <div class="grid">
+    <figure class="card" data-c="web"><div class="thumb t1"></div><figcaption><h3>Website Toko Hijab Selina</h3><p>Project UAS TECHNOPRENEURSHIP</p></figcaption></figure>
+    <figure class="card" data-c="desain"><div class="thumb t2"></div><figcaption><h3>Desain UI/UX Toko Kopi</h3><p>Project UAS DESAIN UI/UX</p></figcaption></figure>
+    <figure class="card" data-c="web"><div class="thumb t3"></div><figcaption><h3>Website Journaling</h3><p>Untuk kegiatan Journaling</p></figcaption></figure>
+    <figure class="card" data-c="desain"><div class="thumb t4"></div><figcaption><h3>Desain Poster Digital</h3><p>Untuk keperluan Lomba</p></figcaption></figure>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div class="info">
+      <p>Email: shellaalfina637@email.com</p>
+      <p>WhatsApp: 082271482066</p>
+      <p>Instagram: @shellaalfn</p>
+      <p>Meulaboh, Aceh Barat</p>
+    </div>
+    <div class="form" id="form">
+      <input id="nama" placeholder="Nama Anda">
+      <input id="email" placeholder="Email Anda">
+      <textarea id="pesan" rows="4" placeholder="Pesan Anda"></textarea>
+      <p id="note" role="status"></p>
+      <button class="btn-wave" id="send">Kirim pesan</button>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Shella Alfina</footer>
+<button id="top" aria-label="Ke atas">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
